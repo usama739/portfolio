@@ -6,21 +6,6 @@ import "react-vertical-timeline-component/style.min.css";
 
 const experiences = [
   {
-    title: "Full Stack PHP Developer",
-    textColor: "text-blue-400",
-    company_name: "Anomoz Softwares",
-    icon: "/assets/anomoz.png",
-    iconBg: "white",
-    date: "March 2024 - March 2025",
-    points: [
-      "Maintained and enhanced core modules in a CRM and ERP system using PHP and MySQL.",
-      "Built reusable front-end components using jQuery, HTML, and Bootstrap for business workflows.",
-      "Collaborated with QA and UI/UX teams to implement bug fixes and feature enhancements on live systems.",
-      "Wrote clean, modular backend logic ensuring scalability and database integrity.",
-      "Improved system performance by optimizing SQL queries and reducing redundant API calls.",
-    ],
-  },
-  {
     title: "Full Stack Developer",
     textColor: "text-purple-400",
     company_name: "Freelance",
@@ -35,6 +20,22 @@ const experiences = [
       "Containerized the entire application using Docker and set up CI/CD pipelines with GitHub Actions for seamless deployment to DigitalOcean.",
     ],
   },
+  {
+    title: "Full Stack PHP Developer",
+    textColor: "text-blue-400",
+    company_name: "Anomoz Softwares",
+    icon: "/assets/anomoz.png",
+    iconBg: "white",
+    date: "March 2024 - March 2025",
+    points: [
+      "Maintained and enhanced core modules in CRM and ERP systems using PHP and MySQL.",
+      "Built reusable front-end components using jQuery, HTML, and Bootstrap for business workflows.",
+      "Collaborated with QA and UI/UX teams to implement bug fixes and feature enhancements on live systems.",
+      "Wrote clean, modular backend logic ensuring scalability and database integrity.",
+      "Improved system performance by optimizing SQL queries and reducing redundant API calls.",
+    ],
+  },
+  
 ];
 
 const Experience = () => {
